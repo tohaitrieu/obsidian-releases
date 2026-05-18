@@ -27067,5 +27067,12 @@
     "author": "karx",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Digital garden pipeline: inbox scoring, LLM-powered frontmatter enrichment, and WikiLink suggestions — no terminal needed.",
     "repo": "karx/kaaroGarden"
+  },
+  {
+    "id": "ultimate-slides",
+    "name": "Ultimate Slides",
+    "author": "To Trieu",
+    "description": "This plugin has not been manually reviewed by Obsidian staff. Create markdown-based presentations with reveal.js. 36+ templates, Navigator panel, Mermaid diagrams, live preview.",
+    "repo": "tohaitrieu/obsidian-ultimate-slides"
   }
 ]
